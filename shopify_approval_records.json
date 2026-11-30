@@ -1,0 +1,16 @@
+
+{
+  "approval_records": [
+    {
+      "product_id": "gid://shopify/Product/16249984221350",
+      "product_name": "The Hidden Snowboard",
+      "approved_features": [
+        "snowboard_weight: 8.0 POUNDS"
+      ],
+      "features_approved": true,
+      "review_status": "approved",
+      "review_note": "用户已确认商品重量为真实、准确的规格",
+      "review_date": "2026-11-30"
+    }
+  ]
+}
