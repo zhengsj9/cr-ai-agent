@@ -12,6 +12,11 @@ from profit_tools import (
 )
 from listing_tools import generate_product_listing
 
+
+from shopify_product_tools import (
+    find_shopify_product
+)
+
 # ==================================
 # 第一部分：加载环境配置
 # ==================================
@@ -96,6 +101,23 @@ tools = [
         }
         
     },
+    {
+    "type": "function",
+    "function": {
+        "name": "get_shopify_product",
+        "description": "根据商品ID查询Shopify商品信息",
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "product_id": {
+                    "type": "string"
+                }
+            },
+            "required": ["product_id"],
+            "additionalProperties": False
+        }
+    }
+},
 
     # ==================================
     # 工具二：货币换算
