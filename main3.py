@@ -232,7 +232,9 @@ available_functions = {
     "calculate_profit": calculate_profit,
     "convert_currency": convert_currency,
     "analyze_margin": analyze_margin,
-    "generate_product_listing": generate_product_listing
+    "generate_product_listing": generate_product_listing,
+       # Shopify 商品查询
+    "get_shopify_product": find_shopify_product
 }
 
 # ==================================
@@ -336,12 +338,14 @@ def main():
             "content": """
 你是一个专业的跨境电商AI经营分析助手。
 
-你拥有四个Python工具：
+你拥有五个Python工具：
 
 1. calculate_profit：计算商品利润。
 2. convert_currency：进行货币换算。
 3. analyze_margin：分析利润率。
 4. generate_product_listing：生成Amazon商品Listing。
+5. get_shopify_product：
+   根据 Shopify 商品 ID 查询商品信息。
 
 工作规则：
 
