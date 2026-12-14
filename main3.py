@@ -576,12 +576,27 @@ def main():
             print("当前对话已经清空。")
             continue
 
+
+
         # 保存用户本次输入
-        messages.append({"role": "user", "content": question})
+        messages.append({
+            "role": "user",
+            "content": question
+        })
+
+        # 请求模型之前，先优化对话历史
+        trim_conversation_history(
+            messages,
+            max_turns=5
+        )
 
         print("\nAI正在思考，请稍候...\n")
 
-        try:
+
+    # 将优化后的对话历史交给Agent
+    answer = run_agent(messages)
+
+    try:
 
             # 把完整对话历史交给Agent
             answer = run_agent(messages)
@@ -589,7 +604,7 @@ def main():
             print("\n========== AI回答 ==========")
             print(answer)
 
-        except Exception as error:
+    except Exception as error:
 
             print("\n程序执行失败：", error)
 

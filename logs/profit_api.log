@@ -32,3 +32,10 @@ RuntimeError: Day49内部异常测试
 2026-12-10 12:04:50,716 | WARNING | profit_api | API Key 认证失败
 2026-12-10 12:04:50,728 | INFO | profit_api | API Key 认证成功
 2026-12-10 12:04:50,741 | ERROR | profit_api | 服务器未配置 PROFIT_API_KEY
+2026-12-11 15:18:32,558 | INFO | profit_api | API Key 认证成功
+2026-12-11 15:18:32,561 | INFO | profit_api | 收到商品利润计算请求
+2026-12-11 15:18:32,564 | INFO | profit_api | 利润计算成功 | 利润：114.94 元 | 利润率：53.23%
+2026-12-11 15:18:32,575 | WARNING | profit_api | API Key 认证失败
+2026-12-11 15:18:32,587 | WARNING | profit_api | API Key 认证失败
+2026-12-11 15:18:32,598 | INFO | profit_api | API Key 认证成功
+2026-12-11 15:18:32,612 | ERROR | profit_api | 服务器未配置 PROFIT_API_KEY
