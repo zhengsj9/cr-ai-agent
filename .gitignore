@@ -1,9 +1,32 @@
 
-.env
-.venv/
+# Python 缓存
 __pycache__/
-*.pyc
-.vscode/
+*.py[cod]
 .pytest_cache/
-output/
+
+# Python 虚拟环境
+.venv/
+.venv-*/
+
+# 环境变量及密钥
+.env
+.env.*
+!.env.example
+
+# VS Code
+.vscode/
+
+# 日志文件
+logs/
+*.log
+
+# 向量数据库
 chroma_db/
+
+# 程序生成文件
+output/
+
+# Python 构建文件
+build/
+dist/
+*.egg-info/
