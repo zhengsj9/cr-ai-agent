@@ -593,10 +593,9 @@ def main():
         print("\nAI正在思考，请稍候...\n")
 
 
-        # 将优化后的对话历史交给Agent
-        answer = run_agent(messages)
-
         try:
+                    # 将优化后的对话历史交给Agent
+            answer = run_agent(messages)
             print("\n========== AI回答 ==========")
             print(answer)
 
