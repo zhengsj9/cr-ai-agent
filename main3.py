@@ -597,10 +597,6 @@ def main():
         answer = run_agent(messages)
 
         try:
-
-            # 把完整对话历史交给Agent
-            answer = run_agent(messages)
-
             print("\n========== AI回答 ==========")
             print(answer)
 
