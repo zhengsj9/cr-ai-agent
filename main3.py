@@ -596,7 +596,7 @@ def main():
         # 将优化后的对话历史交给Agent
         answer = run_agent(messages)
 
-    try:
+        try:
 
             # 把完整对话历史交给Agent
             answer = run_agent(messages)
@@ -604,7 +604,7 @@ def main():
             print("\n========== AI回答 ==========")
             print(answer)
 
-    except Exception as error:
+        except Exception as error:
 
             print("\n程序执行失败：", error)
 
